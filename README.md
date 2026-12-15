@@ -22,7 +22,7 @@ Keeps track of house listings from Immoweb, the main Belgian real estate site: s
 
 A 3D platformer that runs in the browser: 6 levels to run and jump through as fast as you can. School project made in a team of 5.
 
-➡️ [Play it](https://ractouf.github.io/web2-2022-project-group-03/)
+[Play it](https://ractouf.github.io/web2-2022-project-group-03/)
 
 ### [Beckers Cup](https://github.com/Ractouf/beckers-cup)
 
@@ -30,7 +30,7 @@ A 3D platformer that runs in the browser: 6 levels to run and jump through as fa
 
 The website of a yearly pétanque tournament: brackets and results of every edition, a photo gallery and a random team maker.
 
-➡️ [Visit it](https://ractouf.github.io/beckers-cup/)
+[Visit it](https://ractouf.github.io/beckers-cup/)
 
 ### [dotfiles](https://github.com/Ractouf/dotfiles)
 
